@@ -1,0 +1,57 @@
+{
+ "field_panel:50436e1c9eeecc25e09700d27f67eaf8052d55b917325cabdee157d42e89b34b": {
+  "readable": true,
+  "artifact_label": "PANEL-001",
+  "model_label": "NORTHSTAR NS-200",
+  "warning_code": "A-17",
+  "measured_label": "TEMP",
+  "measured_value": "48 C",
+  "indicator": "amber ADVISORY",
+  "reported_site": "LHR-045",
+  "notes": null
+ },
+ "reference_diagram:a2b4fda3a284f7f3245341f1294d27f605e139f87a4a46a9ea45c2827ce9a20a": {
+  "model_label": "NS-220",
+  "labelled_fields": [
+   "Model label -> NS-220 text",
+   "Warning field -> WARNING: -- line",
+   "Measured value -> Right side of the display",
+   "Status indicator -> Yellow dot next to ADVISORY"
+  ],
+  "display_contents": "WARNING: --\nHUMIDITY\n--",
+  "diagram_label": "DIAG-002 | Reference only | Revision 1.0"
+ },
+ "field_panel:a8067b8dba7576130f1d0f18a96dc6842d2abf9d57c02062b312dcc7270c436c": {
+  "readable": true,
+  "artifact_label": "PANEL-006",
+  "model_label": "NORTHSTAR NS-220",
+  "warning_code": "A-17",
+  "measured_label": "HUMIDITY",
+  "measured_value": "77 %RH",
+  "indicator": "amber ADVISORY",
+  "reported_site": "LHR-045",
+  "notes": null
+ },
+ "field_panel:5630fe5f6a4ba82e075b41a6f8b346e7cc45ec4ac5c47748ec7c686046d3fafd": {
+  "readable": true,
+  "artifact_label": "PANEL-002",
+  "model_label": "NORTHSTAR NS-200",
+  "warning_code": "A-71",
+  "measured_label": "TEMP",
+  "measured_value": "--",
+  "indicator": "amber ADVISORY",
+  "reported_site": "LHR-045",
+  "notes": null
+ },
+ "field_panel:348cb6f961988fbaa14ba57c8ce71c3cb707c84251c40dd5deef002c4d230866": {
+  "readable": true,
+  "artifact_label": "PANEL-005",
+  "model_label": "NORTHSTAR NS-200",
+  "warning_code": "A-18",
+  "measured_label": "COOLING",
+  "measured_value": "UNKNOWN",
+  "indicator": "amber ADVISORY",
+  "reported_site": "ISB-019",
+  "notes": null
+ }
+}
