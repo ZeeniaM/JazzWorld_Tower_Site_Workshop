@@ -1,0 +1,8 @@
+Tower Site Support Assistant - JazzWorld AI Associate Programme, Module 8, Session 3
+Submitted by: Zeenia Malik
+
+Deployed app: https://jazzworld-tower-assistant-zeenia-malik.streamlit.app/
+Source code:  https://github.com/ZeeniaM/JazzWorld_Tower_Site_Workshop
+
+How to test: pick a Site ID and a panel photo in the sidebar (or load an example question such as T05),
+then ask a question. Each answer shows the tools used, verified citations, the safety check and the tool trace.
